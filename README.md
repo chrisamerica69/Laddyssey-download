@@ -46,4 +46,4 @@ If the host's router won't let anybody in, the game says why and what to do abou
 app such as Tailscale, ZeroTier or Radmin VPN: everybody installs it, and you join the address it gives the host.
 
 ---
-Version of 26 December 2026. Made with the [Godot Engine](https://godotengine.org/license). Sounds from Freesound (CC0).
+Version of 26 December 2026, 3:18 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license). Sounds from Freesound (CC0).
