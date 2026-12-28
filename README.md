@@ -1,12 +1,16 @@
-# Darkfall
+# The Laddyssey
+
+*Another ale, another tale.* (It used to be called Darkfall.)
 
 A medieval adventure for one to four. The Goblin King has got Ned. Go and get him back, one boss at a time.
 
 ## Getting it
 
-1. Click **Darkfall.zip** in the list above, then the download button (the arrow pointing down into a tray).
+1. Click **Laddyssey.zip** in the list above, then the download button (the arrow pointing down into a tray).
 2. Right-click the zip and choose **Extract All**.
-3. Open **Darkfall.exe**. There's nothing to install.
+3. Open **Laddyssey.exe**. There's nothing to install.
+
+**Keep the three files together.** The two .dll files are for Steam: without them you can only play alone.
 
 Windows will probably say **"Windows protected your PC"**, because the game isn't signed by a company. Press **More info**,
 then **Run anyway**.
@@ -14,12 +18,29 @@ then **Run anyway**.
 You need 64-bit Windows 10 or 11 and a graphics card that can do Vulkan (most from the last eight years or so). If it
 runs slowly, turn the detail down in Settings, on the Picture page.
 
-**Got an older version?** Put the new Darkfall.exe where the old one was. Your characters are saved somewhere else on your
-PC, so you keep them.
+**Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
+PC. You can delete the old one.
 
-## What's new (27 December 2026, evening)
+## What's new (28 December 2026)
 
 **Everybody needs this version.** The old one can't join it.
+
+**New**
+- **A new name:** Darkfall is now The Laddyssey, with a new main menu in the pub.
+- **Playing together goes through Steam.** No more addresses, ports or router trouble. Host a game and pick friends to
+  invite, or join a friend who's hosting. See "Playing together" below.
+- **The bar is home once the Goblin King is beaten.** You come back to it after the ending, with the traders, the notice
+  board, and Ned and the King having a drink.
+
+**Changes and fixes**
+- The Chain Whip has a left-click combo: side, side, overhead. Its damage is down 10%.
+- Damage numbers are on to begin with. You can turn them off in Settings, on the Picture page.
+- The item pages don't move about when you point at things, and trading things in shows you what you got.
+- Picking a spell and then a key for it no longer puts a different spell there.
+- Start over now empties the collection log too.
+- The market's tents stand on the ground.
+
+## 27 December, evening
 
 **New**
 - **A new boss: Hollowhorn the Lender.** A huge demon with a hammer and a chain whip. He's on the notice board once you've
@@ -44,7 +65,7 @@ PC, so you keep them.
 - **Friends meet in the market.** Hosting or joining puts you straight in, and you can box each other while you wait.
 - **Fight a beaten boss again** from the notice board in any market, even after the ending.
 - **Vote after each boss:** back to the market, or fight it again.
-- **Damage numbers** over enemies, a colour for each player (off until you turn them on in Settings, on the Picture page).
+- **Damage numbers** over enemies, a colour for each player.
 
 **Wizard**
 - The staff is now a melee weapon, and you start with three quick spells: Zap, Fireball and Icicle.
@@ -84,17 +105,22 @@ A gamepad works too.
 
 ## Playing together (up to four)
 
-1. Everybody: pick who you are on the first page.
-2. One of you presses **Play with friends**, then **Host Game**. The first time, Windows asks whether to let Darkfall through the firewall: say yes.
-3. You're in the market (or the bar, if the host hasn't started the story). Press **Esc**, then **Host options**, and copy the
-   address there to send to the others.
-4. The others press **Play with friends**, then **Join Game**, paste it in and press **Join**.
-5. Take the road for the story, or pick a boss or the Arena on the notice board. You go when everybody's said yes.
+**You need Steam, open and signed in,** and to be Steam friends with each other. Playing alone doesn't need it.
 
-**You all need the same version.** If it won't let somebody in for that, download it again.
+1. Everybody: open Steam, then the game, and pick who you are on the first page.
+2. One of you presses **Play with friends**, then **Host Game**. Your friends on Steam come up in a list: press **Invite** by
+   whoever you want. (For the list again: **Esc**, then **Invite friends**.)
+3. The others press **Join** on the invitation in Steam, or **Play with friends** and then **Join** by the host's name.
+4. You're all in the market (or the bar, if the host hasn't started the story). Take the road for the story, or pick a boss
+   or the Arena on the notice board. You go when everybody's said yes.
 
-If the host's router won't let anybody in, the game says why and what to do about it. The simplest way round it is a free
-app such as Tailscale, ZeroTier or Radmin VPN: everybody installs it, and you join the address it gives the host.
+**While it's being tested, Steam calls the game "Spacewar".** So:
+- Your friends see you playing Spacewar, and that's what the invitation says.
+- **Have the game open before you're invited.** Otherwise Steam starts the real Spacewar instead.
+
+**You all need the same version.** If somebody's game shows as another version, download it again.
+
+If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 27 December 2026, 9:44 in the evening. Made with the [Godot Engine](https://godotengine.org/license). Sounds from Freesound (CC0).
+Version of 28 December 2026, 3:56 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
