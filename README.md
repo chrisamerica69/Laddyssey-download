@@ -1,6 +1,6 @@
 # The Laddyssey
 
-*Another ale, another tale.* (It used to be called Darkfall.)
+*Another ale, another tale.*
 
 A medieval adventure for one to four. The Goblin King has got Ned. Go and get him back, one boss at a time.
 
