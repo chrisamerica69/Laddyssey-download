@@ -4,9 +4,7 @@
 
 A medieval adventure for one to four. The Goblin King has got Ned. Go and get him back, one boss at a time.
 
-[![The trailer: twenty seconds of drinking, fighting and bad habits](trailer.gif)](trailer.mp4)
-
-*That has no sound. Click it for the trailer with the music.*
+https://github.com/user-attachments/assets/a549172a-825d-44fa-9de6-a3979fc32b26
 
 ## Getting it
 
