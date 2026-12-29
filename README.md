@@ -23,7 +23,8 @@ PC. You can delete the old one.
 
 ## What's new (28 December 2026)
 
-**Everybody needs this version,** even if you already got one earlier today. The older ones can't join it.
+**Everybody needs this version, or the one from 9:11 this evening.** Older ones can't join it. Those two can play together,
+but get this one if you're a wizard.
 
 **New**
 - **A new name:** Darkfall is now The Laddyssey, with a new main menu in the pub.
@@ -35,6 +36,9 @@ PC. You can delete the old one.
   You can mix them with Reserve ones too. It comes off one of the bosses yours came from, or it's one of Rummage's own.
 
 **Changes and fixes**
+- **Spells no longer go through a boss when you're right up against him.** Most of them had it, Mossjaw and the Warden worst.
+- **"Fight again"** is there after a boss when you're playing alone, too.
+- The crowd in the bar is a lot quieter.
 - **Hollowhorn** has no coin presses on his floor any more, so there's nothing to hide behind. In return his swings are honest:
   he no longer holds one back to catch you out.
 - The Chain Whip has a left-click combo: side, side, overhead. Its damage is down 10%.
@@ -127,4 +131,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 28 December 2026, 9:11 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 28 December 2026, 9:54 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
