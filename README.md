@@ -25,10 +25,15 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (28 December 2026)
+## What's new (29 December 2026)
 
-**Everybody needs this version, or the one from 9:11 this evening.** Older ones can't join it. Those two can play together,
-but get this one if you're a wizard.
+This one can play together with the two from the evening of 28 December (9:11 and 9:54). Older ones can't join it.
+
+- **A master volume** in Settings, on the Sound page: everything up or down at once.
+- The music's on/off switch is gone. Turn **Music volume** all the way down instead. If you had it switched off, it still is.
+- The crowd in the bar is quieter again.
+
+## 28 December
 
 **New**
 - **A new name:** Darkfall is now The Laddyssey, with a new main menu in the pub.
@@ -42,7 +47,7 @@ but get this one if you're a wizard.
 **Changes and fixes**
 - **Spells no longer go through a boss when you're right up against him.** Most of them had it, Mossjaw and the Warden worst.
 - **"Fight again"** is there after a boss when you're playing alone, too.
-- The crowd in the bar is a lot quieter.
+- The crowd in the bar is quieter.
 - **Hollowhorn** has no coin presses on his floor any more, so there's nothing to hide behind. In return his swings are honest:
   he no longer holds one back to catch you out.
 - The Chain Whip has a left-click combo: side, side, overhead. Its damage is down 10%.
@@ -135,4 +140,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 28 December 2026, 9:54 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 29 December 2026, 9:14 in the morning. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
