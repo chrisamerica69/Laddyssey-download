@@ -4,6 +4,10 @@
 
 A medieval adventure for one to four. The Goblin King has got Ned. Go and get him back, one boss at a time.
 
+[![The trailer: twenty seconds of drinking, fighting and bad habits](trailer.gif)](trailer.mp4)
+
+*That has no sound. Click it for the trailer with the music.*
+
 ## Getting it
 
 1. Click **Laddyssey.zip** in the list above, then the download button (the arrow pointing down into a tray).
