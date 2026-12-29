@@ -23,7 +23,7 @@ PC. You can delete the old one.
 
 ## What's new (28 December 2026)
 
-**Everybody needs this version.** The old one can't join it.
+**Everybody needs a version from 28 December.** Older ones can't join it. (The afternoon's and the evening's can play together.)
 
 **New**
 - **A new name:** Darkfall is now The Laddyssey, with a new main menu in the pub.
@@ -31,6 +31,8 @@ PC. You can delete the old one.
   invite, or join a friend who's hosting. See "Playing together" below.
 - **The bar is home once the Goblin King is beaten.** You come back to it after the ending, with the traders, the notice
   board, and Ned and the King having a drink.
+- **Gold for gold at Rummage's table** *(added in the evening)*. Three Top Shelf things get you a different Top Shelf thing.
+  You can mix them with Reserve ones too. It comes off one of the bosses yours came from, or it's one of Rummage's own.
 
 **Changes and fixes**
 - The Chain Whip has a left-click combo: side, side, overhead. Its damage is down 10%.
@@ -123,4 +125,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 28 December 2026, 3:56 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 28 December 2026, 8:39 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
