@@ -23,9 +23,9 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (29 December 2026, evening)
+## What's new (30 December 2026)
 
-**Everybody needs this version.** It can't play together with older ones, this morning's included.
+**Everybody needs this version.** It can't play together with older ones.
 
 **New**
 - **Two new Tempo skills for the fighter.** Accelerando: every hit you land makes you attack faster, up to 25%. It replaces
@@ -55,8 +55,9 @@ PC. You can delete the old one.
 - **Fighter:** Iron Skin takes 40% off damage. Big-Boned is +20% damage, +20% health and a bigger you. Walking Anvil takes
   another 10% off and stops you being knocked down.
 - One swing can't hit Hollowhorn twice while he hangs off the edge.
+- The game no longer crashes as it closes after Hollowhorn or the ending.
 
-## Earlier on 29 December
+## 29 December
 
 - **A master volume** in Settings, on the Sound page: everything up or down at once.
 - The music's on/off switch is gone. Turn **Music volume** all the way down instead. If you had it switched off, it still is.
@@ -169,4 +170,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 29 December 2026, 10:32 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 30 December 2026, 10:08 in the morning. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
