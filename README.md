@@ -23,9 +23,40 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (29 December 2026)
+## What's new (29 December 2026, evening)
 
-This one can play together with the two from the evening of 28 December (9:11 and 9:54). Older ones can't join it.
+**Everybody needs this version.** It can't play together with older ones, this morning's included.
+
+**New**
+- **Two new Tempo skills for the fighter.** Accelerando: every hit you land makes you attack faster, up to 25%. It replaces
+  Never Still. Allegro: jump again in the air, move at full walking speed up there, and attack 15% faster.
+- **Boss fights have a new look on screen,** with icons for your health, abilities and whatever's affecting you.
+- **Every skill description is rewritten** to be clear and to say things the same way.
+- **You're called what you are on Steam** in the game.
+- **Pick by rarity** on the Equipment page and at Rummage's table, as well as by kind of item.
+- Hold Space to keep jumping. Hold left click and your combo carries on through jumps.
+
+**Bosses**
+- **Some big hits knock you down** if you take them full on: the Goblin King's, Hollowhorn's and the dragon's.
+- **Yellow glint: you can parry it. Red glint: you can't.** Thrown things follow that too now.
+- **Hollowhorn** hits harder, and every lash of his chain that gets you makes the next one worse. His side whips run low, so you
+  can jump them right up close. His coins go where you're looking when you parry them, so aim at him.
+- **The Goblin King:** a sound warns you before his gold comes down, damage numbers show on his shield, and the tables and
+  barrels that people got stuck on are gone. Being hit by his green potions or kegs halves your healing for 10 seconds.
+- **The Gravel Warden** speeds up his flying swords and waves the longer they go on.
+- **Old Scorchbelly** is quicker up close, and you can't hide under his chin or behind him.
+- **Mossjaw's road** is fenced, and everybody's put on the bridge when he wakes.
+- Grimsby's beam no longer goes through pillars.
+- Beating the Goblin King gives you every Round you could have won at the bar games.
+
+**Changes and fixes**
+- **Wizard:** small hits push a chant back instead of breaking it. If something big does break it, the same spell picks up from
+  60% when you're back up.
+- **Fighter:** Iron Skin takes 40% off damage. Big-Boned is +20% damage, +20% health and a bigger you. Walking Anvil takes
+  another 10% off and stops you being knocked down.
+- One swing can't hit Hollowhorn twice while he hangs off the edge.
+
+## Earlier on 29 December
 
 - **A master volume** in Settings, on the Sound page: everything up or down at once.
 - The music's on/off switch is gone. Turn **Music volume** all the way down instead. If you had it switched off, it still is.
@@ -138,4 +169,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 29 December 2026, 9:14 in the morning. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 29 December 2026, 10:32 in the evening. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
