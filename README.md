@@ -34,11 +34,17 @@ PC. You can delete the old one.
 - **A new tier of items** from the new bosses, and a Round to spend for each of them.
 - The road isn't finished: it stops after the Late Ambrose for now.
 
+**Changed**
+- **Melee attacks no longer push you forward.** Swords, maces, spears, whips and staffs all swing from where you stand, so stand
+  a bit closer than you used to.
+- **No more bag limit.** Carry as much as you like.
+- **A new icon** for the game.
+
 **Fixes**
+- **What a boss drops can always be picked up.** With a full bag you got the menu for the road instead of your items.
+- **A rare crash** while one place was changing for the next.
 - **Black stools, mugs, barrels and hands on some AMD graphics cards** (seen on an RX 5700 XT). If you were given an
   **override.cfg** to try for this, delete it.
-- **Fast melee attacks no longer fall short.** With a lot of attack speed, each swing carried you less far forward and cut the air
-  in front of the enemy.
 - **Swings no longer pass through an enemy who's right up against you.**
 
 ## 30 December
@@ -186,4 +192,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 31 December 2026, 2:17 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 31 December 2026, 4:01 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
