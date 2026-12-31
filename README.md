@@ -23,9 +23,25 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (30 December 2026)
+## What's new (31 December 2026)
 
 **Everybody needs this version.** It can't play together with older ones.
+
+**New: the second adventure, the first half of it**
+- Once the Goblin King's beaten, **sit down on your stool in the bar** and stay for one more.
+- **Three new bosses:** Old Fathom, the Lookout and the Late Ambrose, each somewhere new.
+- **New places to stop on the way,** with the traders you know.
+- **A new tier of items** from the new bosses, and a Round to spend for each of them.
+- The road isn't finished: it stops after the Late Ambrose for now.
+
+**Fixes**
+- **Black stools, mugs, barrels and hands on some AMD graphics cards** (seen on an RX 5700 XT). If you were given an
+  **override.cfg** to try for this, delete it.
+- **Fast melee attacks no longer fall short.** With a lot of attack speed, each swing carried you less far forward and cut the air
+  in front of the enemy.
+- **Swings no longer pass through an enemy who's right up against you.**
+
+## 30 December
 
 **New**
 - **Two new Tempo skills for the fighter.** Accelerando: every hit you land makes you attack faster, up to 25%. It replaces
@@ -170,4 +186,4 @@ A gamepad works too.
 If Windows asks whether to let The Laddyssey through the firewall, say yes.
 
 ---
-Version of 30 December 2026, 10:08 in the morning. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
+Version of 31 December 2026, 2:17 in the afternoon. Made with the [Godot Engine](https://godotengine.org/license) and [GodotSteam](https://godotsteam.com). Sounds from Freesound (CC0).
