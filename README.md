@@ -4,11 +4,13 @@
 
 A medieval adventure for one to four lads. The Goblin King has got Ned. Go and get him back, one boss at a time.
 
+## [⬇ Download The Laddyssey for Windows](https://github.com/chrisamerica69/Laddyssey-download/raw/main/Laddyssey.zip)
+
 https://github.com/user-attachments/assets/a549172a-825d-44fa-9de6-a3979fc32b26
 
 ## Getting it
 
-1. Click **Laddyssey.zip** in the list above, then the download button (the arrow pointing down into a tray).
+1. **[Download the game](https://github.com/chrisamerica69/Laddyssey-download/raw/main/Laddyssey.zip)** (about 100 MB).
 2. Right-click the zip and choose **Extract All**.
 3. Open **Laddyssey.exe**. There's nothing to install.
 
@@ -23,7 +25,30 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (1 January 2027)
+## What's new (1 January 2027, late evening)
+
+**Everybody needs this version.** It can't play together with older ones.
+
+**The Huntsman**
+- **The deer chase handles better.** Sprint is a proper burst, holding back is a hard brake, and your deer levels off beside him
+  instead of running past.
+- **His spear and his stag's shoulder give more warning** in the chase.
+- **With friends, you only see the riders in the mist that are after you.**
+
+**Other changes**
+- **The dark elf makes more of an entrance,** and Ned has a last word.
+- **Battle Hymn** goes off at once, like Blink, and gives 25% (was 30%).
+- **With friends, "ready up" is shown from the start** in the markets and the pub.
+- **After going overboard** nothing can hurt you till you've had a second on your feet.
+- **A plainer icon** for the game.
+
+**Fixes**
+- "Fight again" came up while a friend was still fighting.
+- You could blink off the boat, and over the edge in some other fights.
+- You could walk past the way on in the markets.
+- Trading up at Rummage's no longer clears your bag's filters.
+
+## 1 January 2027
 
 **Everybody needs this version.** It can't play together with older ones.
 
