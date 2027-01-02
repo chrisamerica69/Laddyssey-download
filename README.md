@@ -23,9 +23,29 @@ runs slowly, turn the detail down in Settings, on the Picture page.
 **Got an older version?** Your characters and settings carry over, from Darkfall too. They're saved somewhere else on your
 PC. You can delete the old one.
 
-## What's new (31 December 2026)
+## What's new (1 January 2027)
 
 **Everybody needs this version.** It can't play together with older ones.
+
+**New: the rest of the second adventure**
+- **Two new bosses:** the Huntsman, with a chase through the forest on a deer at the end, and Lord Quietus in his palace.
+- **New places, new items and an ending.** The road goes all the way now.
+
+**Changed bosses**
+- **Old Fathom:** his beak's armoured, he throws barrels (parry them back), there are rocks to steer her through, and you can be
+  thrown overboard. New music as well.
+- **The Lookout is blind.** He goes by what he hears, so mind how much noise you make. The sheep are gone.
+- **The Late Ambrose:** a longer fight, with his librarians back. The dark gets worse the longer you stand in it.
+
+**Other changes**
+- **You can't walk inside bosses any more.**
+- **Walking Anvil** also makes Iron Skin last 50% longer.
+
+**Fixes**
+- Flickering on the library's arches and over the door in the bar.
+- The Lookout's house no longer floats.
+
+## 31 December
 
 **New: the second adventure, the first half of it**
 - Once the Goblin King's beaten, **sit down on your stool in the bar** and stay for one more.
